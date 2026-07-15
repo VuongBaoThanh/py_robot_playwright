@@ -1,0 +1,20 @@
+backports.cached-property==1.0.2
+certifi==2024.12.14
+grpcio==1.68.1
+grpcio-tools==1.68.1
+overrides==7.4.0
+protobuf==5.29.2
+PyYAML==6.0.2
+robotframework==7.3.2
+robotframework-pabot~=5.0.0
+robotframework-assertion-engine~=3.0.3
+robotframework-browser~=19.1.2
+robotframework-pythonlibcore==4.4.1
+robotframework-requests~=0.9.7
+# rpaframework-windows>=9.0.0 # pip install git+https://github.com/lugi0/rpaframework.git@be37665fedd6371d3ba660fd989d6aaa2ba561aa#subdirectory=packages/windows
+typing_extensions==4.12.2
+wrapt==1.17.0
+pip-system-certs==4.0
+requests~=2.32.0
+pyquery~=2.0.1
+pillow==10.4.0
